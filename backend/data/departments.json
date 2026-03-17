@@ -1,0 +1,42 @@
+{
+  "PWD": {
+    "keywords": ["road", "pothole", "bridge", "footpath", "construction", "repair", "highway", "pavement"],
+    "full_name": "Public Works Department",
+    "level": "state"
+  },
+  "Municipal Corporation": {
+    "keywords": ["garbage", "waste", "drain", "sewage", "street light", "water supply", "sanitation", "park", "nagar palika"],
+    "full_name": "Municipal Corporation / Nagar Palika",
+    "level": "local"
+  },
+  "Education Department": {
+    "keywords": ["school", "teacher", "mid-day meal", "scholarship", "college", "university", "exam", "education", "student"],
+    "full_name": "State Education Department",
+    "level": "state"
+  },
+  "Food & Civil Supplies": {
+    "keywords": ["ration", "PDS", "ration card", "fair price shop", "kerosene", "wheat", "rice", "BPL", "food supply"],
+    "full_name": "Department of Food and Civil Supplies",
+    "level": "state"
+  },
+  "Revenue Department": {
+    "keywords": ["land", "property", "patta", "encroachment", "survey", "mutation", "registry", "land record", "tehsil"],
+    "full_name": "Revenue Department / District Collectorate",
+    "level": "state"
+  },
+  "Police": {
+    "keywords": ["FIR", "police", "crime", "complaint", "harassment", "theft", "assault", "missing", "station"],
+    "full_name": "State Police Department",
+    "level": "state"
+  },
+  "Health Department": {
+    "keywords": ["hospital", "medicine", "doctor", "ambulance", "health center", "PHC", "vaccination", "clinic", "dispensary"],
+    "full_name": "State Health Department",
+    "level": "state"
+  },
+  "Central Government": {
+    "keywords": ["passport", "income tax", "railway", "post office", "EPFO", "bank", "UIDAI", "Aadhaar", "PAN", "central"],
+    "full_name": "Relevant Central Government Ministry",
+    "level": "central"
+  }
+}
